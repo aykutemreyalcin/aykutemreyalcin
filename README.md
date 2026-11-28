@@ -43,11 +43,9 @@ broken right now.
 ## Recent transmissions
 
 <!-- pulse:activity:start -->
-- ` 16d ago` created branch `feat/bf-trademark-checklist` on [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
-- ` 16d ago` merged pull request #18 in [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
-- ` 16d ago` opened pull request #18 in [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
-- ` 30d ago` merged pull request #17 in [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
-- ` 30d ago` opened pull request #17 in [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
+- ` 17d ago` created branch `feat/bf-trademark-checklist` on [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
+- ` 17d ago` merged pull request #18 in [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
+- ` 17d ago` opened pull request #18 in [`printmomentum_landing`](https://github.com/aykutemreyalcin/printmomentum_landing)
 <!-- pulse:activity:end -->
 
 ---
